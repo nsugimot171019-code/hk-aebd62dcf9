@@ -161,6 +161,7 @@ p { margin:0; }
 .w-kind { padding:3px 12px; border:1px solid currentColor; letter-spacing:.1em; }
 .w-role { padding:4px 14px; background:var(--black); color:#fff; border:1px solid var(--black); letter-spacing:.1em; transition:background .35s, color .35s; }
 .work:hover .w-role { background:#fff; color:#000; border-color:#fff; }
+.w-up { padding:4px 14px; border:1px solid currentColor; letter-spacing:.1em; }
 .w-meta { font-size:13px; font-weight:700; letter-spacing:.04em; }
 .work h3 { margin:8px 0 6px; font-size:24px; font-weight:900; line-height:1.5; }
 .w-org { font-size:13px; opacity:.65; }
