@@ -275,6 +275,7 @@ main.pg .sty { border:1px solid var(--black); }
 .ft-logo { font-family:var(--en); font-size:28px; font-weight:700; letter-spacing:-.02em; }
 .ft-logo small { margin-left:12px; font-family:var(--jp); font-size:11px; letter-spacing:.3em; }
 .ft-co { font-size:12px; color:#a8a8a8; }
+.ft-co a { text-decoration:underline; text-underline-offset:3px; }
 
 /* 画面に入ったら、ふわっと出す（JavaScript が動くときだけ） */
 .js .rv { opacity:0; transform:translateY(40px); transition:opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1); }
