@@ -229,6 +229,14 @@ p { margin:0; }
 .art blockquote { margin-left:0; margin-right:0; padding:30px 34px; background:var(--gray); }
 .art blockquote p { font-size:20px; font-weight:900; line-height:1.8; }
 .art cite { display:block; margin-top:10px; font-size:13px; font-style:normal; color:var(--mid); }
+/* 大会の公式サイトへのリンク（実績の一覧の下） */
+.rel { list-style:none; margin:28px 0 0; padding:0; border-top:1px solid var(--black); }
+.rel li { display:flex; align-items:center; gap:20px; flex-wrap:wrap; padding:22px 4px; border-bottom:1px solid var(--line); }
+.rel-tag { flex:none; padding:4px 14px; border:1px solid currentColor; font-size:12px; font-weight:700; letter-spacing:.1em; }
+.rel a { font-weight:700; font-size:16px; text-decoration:none; }
+.rel a i { margin-left:10px; font-style:normal; font-family:var(--en); }
+.rel a:hover { text-decoration:underline; text-underline-offset:4px; }
+.rel-sub { margin-left:auto; font-size:13px; color:#666; }
 .more { margin-top:56px; display:flex; justify-content:flex-end; }
 .pg-list { max-width:none; border-bottom:0; padding-bottom:0; margin-bottom:56px; }
 .pg-list h1 { font-size:18px; margin-top:0; }
